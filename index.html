@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate - Premium Job Portal & Preparation Hub</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for premium aesthetic -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dark-theme">
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" data-route="home">
+                <i class="ph-fill ph-rocket-launch logo-icon"></i>
+                <span>Elevate</span>
+            </a>
+            <div class="nav-links">
+                <a href="#" class="nav-link active" data-route="home">Home</a>
+                <a href="#" class="nav-link" data-route="jobs">Jobs</a>
+                <a href="#" class="nav-link" data-route="preparation">Preparation</a>
+                <a href="#" class="nav-link" data-route="companies">Companies</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="themeToggle"><i class="ph ph-sun"></i></button>
+                <button class="btn btn-primary">Sign In</button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+             <a href="#" class="nav-link active" data-route="home">Home</a>
+             <a href="#" class="nav-link" data-route="jobs">Jobs</a>
+             <a href="#" class="nav-link" data-route="preparation">Preparation</a>
+             <a href="#" class="nav-link" data-route="companies">Companies</a>
+             <button class="btn btn-primary mt-4 w-full">Sign In</button>
+        </div>
+    </nav>
+
+    <main id="app-container">
+        <!-- Views will be injected here by app.js -->
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <i class="ph-fill ph-rocket-launch logo-icon"></i>
+                    <span>Elevate</span>
+                </a>
+                <p>Your ultimate destination for career growth, job hunting, and technical preparation.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <a href="#" data-route="jobs">Browse Jobs</a>
+                    <a href="#" data-route="preparation">Study Materials</a>
+                    <a href="#" data-route="companies">Company Profiles</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Aptitude Prep</a>
+                    <a href="#">DSA Problems</a>
+                    <a href="#">HR Interview Guide</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Elevate. Built with <i class="ph-fill ph-heart text-accent"></i> for developers.</p>
+        </div>
+    </footer>
+
+    <!-- Modals Overlay -->
+    <div id="modal-overlay" class="modal-overlay hidden"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
